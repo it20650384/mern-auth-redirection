@@ -18,7 +18,8 @@ function EmailVerification(){
             const backendUrl = 'http://localhost:5000/app/users/verify-email'; // replace with your backend URL
             await axios.post(backendUrl, {tokenId})
             setSuccess(true);
-        } catch (error) {
+        } catch (error: any) {
+            console.log("Error:", error.response?.data || error.message)
             setSuccess(false);
         }finally { setLoading(false);
         }
