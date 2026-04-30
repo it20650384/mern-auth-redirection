@@ -15,7 +15,7 @@ function EmailVerification(){
 
     const handleEmailVerification = async () => {
         try {
-            const backendUrl = 'http://localhost:5000/api/users/verify-email'; // replace with your backend URL
+            const backendUrl = 'http://localhost:5000/app/users/verify-email'; // replace with your backend URL
             await axios.post(backendUrl, {tokenId})
             setSuccess(true);
         } catch (error) {
